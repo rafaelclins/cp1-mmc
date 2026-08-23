@@ -1,7 +1,7 @@
 # Checkpoint 01 — Soma de Riemann
 
 **Instituição:** FIAP — Faculdade de Informática e Administração Paulista
-**Curso:** _completar_
+**Curso:** _Ciências da Computação_
 **Disciplina:** Modelagem Matemática e Computacional (MMC)
 **Professor:** Roberto G. Beraldo
 **Checkpoint 01 — 2º Semestre**
