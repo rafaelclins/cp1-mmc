@@ -1,0 +1,12 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
